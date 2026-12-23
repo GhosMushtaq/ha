@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — HA Software House</title>
+  <meta name="description" content="Explore web, mobile, UI/UX, and AI automation projects delivered by HA Software House.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="wc-blob wc-blob--1"></div>
+    <div class="wc-blob wc-blob--2"></div>
+    <div class="wc-blob wc-blob--3"></div>
+    <div class="wc-blob wc-blob--4"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="wc-cursor-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">HA</span>
+        <span>HA <span class="brand__sub">Software House</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Start a Project</a>
+        <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Our Portfolio</span>
+        <h1 class="h1">Products crafted with <span class="text-gradient">clarity &amp; care</span>.</h1>
+        <p class="lead" style="max-width: 680px;">Browse a selection of web platforms, mobile apps, and digital systems built by HA Software House.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Web Platforms</button>
+          <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+          <button class="filter-btn" data-filter="design">UI/UX Design</button>
+          <button class="filter-btn" data-filter="ai">Cloud &amp; AI</button>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card project-card reveal"
+            data-category="web"
+            data-title="FinLedger Cloud"
+            data-tag="Web Platform"
+            data-summary="A full-featured cloud accounting and automated invoicing platform serving 1,200+ small businesses with real-time cashflow forecasting and multi-currency tax reports."
+            data-stack="HTML5, CSS3, TypeScript, Node.js, PostgreSQL">
+            <div class="project-thumb project-thumb--1">
+              <span class="project-tag">Web Platform</span>
+              <h3 class="h3">FinLedger Cloud</h3>
+            </div>
+            <div class="project-body">
+              <p class="card__desc">Automated invoicing, expense analytics, and multi-currency reporting dashboard for SMEs.</p>
+              <button class="btn btn--secondary btn--sm" data-project-open style="margin-top: 18px;">View Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="mobile"
+            data-title="CarePulse Health"
+            data-tag="Mobile App"
+            data-summary="Cross-platform healthcare companion enabling patients to book clinic visits, join encrypted video consultations, and receive smart medication reminders."
+            data-stack="Flutter, Firebase, WebRTC, REST API">
+            <div class="project-thumb project-thumb--2">
+              <span class="project-tag">Mobile App</span>
+              <h3 class="h3">CarePulse Health</h3>
+            </div>
+            <div class="project-body">
+              <p class="card__desc">Patient appointment booking, teleconsultation, and prescription tracking across iOS &amp; Android.</p>
+              <button class="btn btn--secondary btn--sm" data-project-open style="margin-top: 18px;">View Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="design"
+            data-title="CraftBazaar Store"
+            data-tag="UI/UX &amp; E-Commerce"
+            data-summary="Complete brand refresh, design system, and fast storefront architecture for an artisan marketplace, boosting mobile checkout conversion by 38%."
+            data-stack="Figma, Design System, JavaScript, Stripe">
+            <div class="project-thumb project-thumb--3">
+              <span class="project-tag">UI/UX Design</span>
+              <h3 class="h3">CraftBazaar Store</h3>
+            </div>
+            <div class="project-body">
+              <p class="card__desc">High-converting storefront with instant search, clean checkout, and vendor inventory tools.</p>
+              <button class="btn btn--secondary btn--sm" data-project-open style="margin-top: 18px;">View Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="ai"
+            data-title="DocuFlow Assistant"
+            data-tag="Cloud &amp; AI"
+            data-summary="Intelligent document intake and classification engine that extracts structured fields from PDFs and invoices, cutting manual data entry time by 75%."
+            data-stack="Python, FastAPI, OpenAI API, Docker, AWS">
+            <div class="project-thumb project-thumb--4">
+              <span class="project-tag">Cloud &amp; AI</span>
+              <h3 class="h3">DocuFlow Assistant</h3>
+            </div>
+            <div class="project-body">
+              <p class="card__desc">AI-powered document parsing and automated approval routing for legal and finance teams.</p>
+              <button class="btn btn--secondary btn--sm" data-project-open style="margin-top: 18px;">View Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="web"
+            data-title="EduTrack Portal"
+            data-tag="Web Platform"
+            data-summary="Unified school management portal featuring attendance tracking, digital gradebooks, fee challan generation, and parent-teacher messaging."
+            data-stack="HTML, CSS, Vanilla JS, Laravel, MySQL">
+            <div class="project-thumb project-thumb--5">
+              <span class="project-tag">Web Platform</span>
+              <h3 class="h3">EduTrack Portal</h3>
+            </div>
+            <div class="project-body">
+              <p class="card__desc">Academic management portal connecting students, teachers, and parents in real time.</p>
+              <button class="btn btn--secondary btn--sm" data-project-open style="margin-top: 18px;">View Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="mobile"
+            data-title="RouteSwift Logistics"
+            data-tag="Mobile App"
+            data-summary="Driver dispatch and proof-of-delivery mobile app with offline route caching, barcode scanning, and live fleet status updates."
+            data-stack="Kotlin, Swift, GraphQL, Google Maps SDK">
+            <div class="project-thumb project-thumb--6">
+              <span class="project-tag">Mobile App</span>
+              <h3 class="h3">RouteSwift Logistics</h3>
+            </div>
+            <div class="project-body">
+              <p class="card__desc">Real-time parcel tracking, optimized delivery routes, and digital signature capture.</p>
+              <button class="btn btn--secondary btn--sm" data-project-open style="margin-top: 18px;">View Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div>
+            <h2 class="h2">Want to build something similar?</h2>
+            <p class="lead" style="margin-top: 8px;">Tell us about your project and let’s plan the right solution together.</p>
+          </div>
+          <a href="contact.html" class="btn btn--primary">Start Your Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal__close" aria-label="Close modal">✕</button>
+      <span class="eyebrow" id="modal-tag" style="margin-bottom: 12px;">Project</span>
+      <h2 class="h2" id="modal-title" style="margin-bottom: 12px;"></h2>
+      <p class="card__desc" id="modal-desc" style="margin-bottom: 20px;"></p>
+      <div class="mini-card">
+        <div class="mini-card__label">Technology Stack</div>
+        <div class="panel-stack" id="modal-stack"></div>
+      </div>
+      <div style="margin-top: 22px;">
+        <a href="contact.html" class="btn btn--primary btn--sm">Discuss a Similar Project</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom: 14px;">
+            <span class="brand__mark">HA</span>
+            <span>HA <span class="brand__sub">Software House</span></span>
+          </a>
+          <p class="card__desc" style="max-width: 300px;">Crafting dependable web, mobile, and custom software solutions with clean engineering and thoughtful design.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <ul class="footer__links">
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">Mobile Apps</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Cloud &amp; Custom Software</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul class="footer__links">
+            <li><a href="mailto:hello@hasoftwarehouse.com">hello@hasoftwarehouse.com</a></li>
+            <li><a href="tel:+923001234567">+92 300 1234567</a></li>
+            <li><span>Lahore, Pakistan</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 HA Software House. All rights reserved.</span>
+        <span>Built with clean HTML, CSS &amp; JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

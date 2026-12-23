@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — HA Software House</title>
+  <meta name="description" content="Contact HA Software House to start a web, mobile, UI/UX, or custom software project.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="wc-blob wc-blob--1"></div>
+    <div class="wc-blob wc-blob--2"></div>
+    <div class="wc-blob wc-blob--3"></div>
+    <div class="wc-blob wc-blob--4"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="wc-cursor-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">HA</span>
+        <span>HA <span class="brand__sub">Software House</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Start a Project</a>
+        <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Contact Us</span>
+        <h1 class="h1">Let’s build something <span class="text-gradient">great together</span>.</h1>
+        <p class="lead" style="max-width: 680px;">Have a project in mind or need technical advice? Send us a message and our team will reply within one business day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid-2" style="align-items: start;">
+        <!-- Contact Form -->
+        <div class="card reveal">
+          <h2 class="h2" style="margin-bottom: 8px;">Send a Message</h2>
+          <p class="card__desc" style="margin-bottom: 24px;">Tell us a little about your timeline and goals.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="name">Full Name</label>
+              <input class="form-control" type="text" id="name" name="name" placeholder="e.g. Ali Raza" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input class="form-control" type="email" id="email" name="email" placeholder="you@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="service">Service Needed</label>
+              <select class="form-control" id="service" name="service">
+                <option value="web">Web Application Development</option>
+                <option value="mobile">Mobile App Development</option>
+                <option value="design">UI/UX &amp; Product Design</option>
+                <option value="custom">Custom Software / Cloud</option>
+                <option value="other">General Consultation</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Project Details</label>
+              <textarea class="form-control" id="message" name="message" placeholder="Briefly describe what you want to build..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width: 100%;">Send Message</button>
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- Direct Contact Info -->
+        <div class="grid" style="gap: 20px;">
+          <div class="card reveal">
+            <div class="card__icon">✉</div>
+            <h3 class="card__title">Email Us</h3>
+            <p class="card__desc">For project inquiries, partnerships, or support:</p>
+            <p style="margin-top: 8px; font-weight: 600;"><a href="mailto:hello@hasoftwarehouse.com" style="color: var(--wc-indigo);">hello@hasoftwarehouse.com</a></p>
+          </div>
+
+          <div class="card reveal">
+            <div class="card__icon">☎</div>
+            <h3 class="card__title">Call or WhatsApp</h3>
+            <p class="card__desc">Monday to Friday, 9:00 AM – 6:00 PM PKT</p>
+            <p style="margin-top: 8px; font-weight: 600;"><a href="tel:+923001234567" style="color: var(--wc-indigo);">+92 300 1234567</a></p>
+          </div>
+
+          <div class="card reveal">
+            <div class="card__icon">⌖</div>
+            <h3 class="card__title">Studio Location</h3>
+            <p class="card__desc">Office 402, Tech Avenue, Gulberg III, Lahore, Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom: 14px;">
+            <span class="brand__mark">HA</span>
+            <span>HA <span class="brand__sub">Software House</span></span>
+          </a>
+          <p class="card__desc" style="max-width: 300px;">Crafting dependable web, mobile, and custom software solutions with clean engineering and thoughtful design.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <ul class="footer__links">
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">Mobile Apps</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Cloud &amp; Custom Software</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul class="footer__links">
+            <li><a href="mailto:hello@hasoftwarehouse.com">hello@hasoftwarehouse.com</a></li>
+            <li><a href="tel:+923001234567">+92 300 1234567</a></li>
+            <li><span>Lahore, Pakistan</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 HA Software House. All rights reserved.</span>
+        <span>Built with clean HTML, CSS &amp; JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
